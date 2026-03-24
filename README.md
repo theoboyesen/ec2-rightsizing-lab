@@ -39,3 +39,5 @@ This lab focused on analyzing EC2 instance utilization using CloudWatch metrics 
 
 ## Key Takeaway
 CloudWatch metrics combined with controlled load testing provide a reliable method for identifying performance bottlenecks and making informed rightsizing decisions.
+
+# Submit
